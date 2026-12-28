@@ -12,7 +12,38 @@ The study area for this particular project, Tokyo, Japan, was chosen from a list
 # 3. Data and File Description
 There are mainly two different types of data utilized in the course of this project: AI-generated descriptions and human data, collected from different sources. The data in its raw form is available in the folder !!!RAW DATA. For the spatial and semantic signature tasks, there are different datasets which differ slightly in the way the extracted place names and named entities were handled. For the KDE maps, for example, the mentions of Tokyo, Japan, and any places outside of the study area were removed (filename: XXX). Since these mentions are important for the semantic signature, they were retained in a separate dataset for the semantic tasks (filename: XXX). 
 The processing of the raw excel file for the AI-generated perspectives is written down in the document "Notes for the data cleaning process of the AI-generated perspectives".
-
+The folder structure looks as following:
+```text
+.
+├── data/
+│   ├── data for semantic signature/
+│   │   ├── human/
+│   │   └── llm/
+│   ├── data for spatial signature/
+│   │   ├── human/
+│   │   └── llm/
+│   └── raw data/
+│       ├── raw human data/
+│       └── raw llm data/
+├── results/
+│   ├── semantic signature/
+│   │   ├── human/
+│   │   ├── human_human/
+│   │   ├── llm/
+│   │   │   ├── cross_configuration_cosine similarity/
+│   │   │   ├── cross_perspective_cosine similarity/
+│   │   │   └── cross_perspective_jaccard_index/
+│   │   └── llm_human/
+│   │       ├── cosine_similarity/
+│   │       └── jaccard_index/
+│   │           ├── AI-Human Jaccard Index named entities/
+│   │           └── AI-Human Jaccard Index places/
+│   └── spatial signature/
+│       ├── human/
+│       └── llm/
+├── Notes for the data cleaning process of the AI-generated perspectives.md
+└── README.md
+```
 # 4. Methods and Procedures
 
 # 5. License and Usage Conditions
