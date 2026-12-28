@@ -47,10 +47,16 @@ The folder structure looks as following:
 # 4. Methods and Procedures
 
 # 5. License and Usage Conditions
-The original datasets, figures and analysis results produced for this project are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), to the extent that the author holds the necessary rights.
+All original datasets, visualizations, and analytical outputs created as part of this Capstone Project are made available under the Creative Commons Attribution 4.0 International License (CC BY 4.0), insofar as the author holds the relevant rights.
 
-No exclusive copyright is claimed over purely AI-generated descriptions.
+Descriptions generated entirely by artificial intelligence are provided without any claim to exclusive copyright by the author.
 
-Human-written descriptions and other third-party material are excluded from this license and remain subject to their respective copyright, licensing terms and applicable conditions of use.
+Descriptions obtained from human-written sources, as well as any other third-party content, are not covered by the project's license. Such materials remain subject to their original copyright provisions, licensing agreements and terms of use.
 
 # 6. Related Sources
+Britannica: https://www.britannica.com
+Reddit: https://www.reddit.com/
+Tripadvisor: https://www.tripadvisor.at/
+Wikipedia: https://en.wikipedia.org/
+Wikitravel: https://wikitravel.org/en
+
