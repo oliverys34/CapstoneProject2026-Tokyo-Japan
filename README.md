@@ -56,25 +56,30 @@ The folder structure looks as following:
 ```
 
 # 4. Methods and Procedures
-This project utilizes methods such as AI-generation of perspectives, Named Entity Recognition, Geocoding, Kernel Density Estimation, Jaccard Index, and Cosine Similarity. AI was used in several of the steps, such as data cleaning and preprocessing for example:
+This project utilizes methods such as AI-generation of perspectives, Named Entity Recognition, Geocoding, Kernel Density Estimation, Jaccard Index, and Cosine Similarity. AI was used in several of the steps, such as creating code and preprocessing, for example. The AI usage can be seen here in the data preprocessing:
 
-a) Data Collection (LLM-generation of the perspectives and collection of the human data)
+# a) Data Collection (LLM-generation of the perspectives and collection of the human data):
+
 The perspectives were generated using the u:ai API key in combination with a code provided to us by the lecturers. To fit the purposes of this project and automize the process, the code was modified to generate the perspectives in batches of 5.
 
 The human data was collected by manually searching online for interesting sources.
 
-b) Data Cleaning
+# b) Data Cleaning:
+
 The perspectives were cleaned, mainly cutting off unfinished sentences and resolving some weird formatting. The content of the perspectives were NOT changed in that process.
 
 For the human data, the relevant texts were copied from their respective websites and forums. Tags, user names, and similar things were manually removed without changing the contents of the texts.
 
-c) Place Name and Named Entity Extraction
+# c) Place Name and Named Entity Extraction:
+
 This was done by utilizing GPT-6.2. The lecturers recommended using GPT-5.5 in the slides, but since it wasn't available at the time of the extraction, and there wasn't any credit left on the API key, GPT-6.2 was utilized. The prompts can be found in the document ["Notes for the data cleaning process of the AI-generated perspectives"](https://github.com/oliverys34/CapstoneProject2026-Tokyo-Japan/blob/main/Notes%20for%20the%20data%20cleaning%20process%20of%20the%20AI-generated%20perspectives.md).
 
-d) Removal of Tokyo, Japan, and Other Places Outside of the Study Area
+# d) Removal of Tokyo, Japan, and Other Places Outside of the Study Area:
+
 This was done by utilizing GPT-6.2 again. This resulted in a excel file useable for the Spatial Signature.
 
-e) Name Normalization of the Place Names and Named entities
+# e) Name Normalization of the Place Names and Named entities:
+
 GPT-6.2 was given several examples on how to normalize the terms in the prompt. After it did the task, the file was manually checked for some obvious mistakes. 
 
 
